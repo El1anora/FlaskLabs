@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+        <div class="card shadow-sm border-0">
+            <div class="card-body p-4">
+                <h2 class="card-title h4 mb-3">Пливіть:3</h2>
+                <p class="text-muted mb-0">Це головна сторінка мого Flask проєкту.</p>
+                <img src="{{ url_for('static', filename='image/images.jpg') }}" alt="котик" width="500" height="600">
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
